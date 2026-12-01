@@ -1,0 +1,5 @@
+description: "Explicit context threading for Witness-derived clients."
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: compositions
