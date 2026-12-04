@@ -14,7 +14,7 @@ let package = Package(
     products: [
         .library(
             name: "Witness Context",
-            targets: ["WitnessContext"]
+            targets: ["Witness Context"]
         )
     ],
     dependencies: [
@@ -22,15 +22,14 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "WitnessContext",
+            name: "Witness Context",
             dependencies: [
                 .product(name: "Witnesses", package: "witnesses")
             ]
         ),
         .testTarget(
             name: "Witness Context Tests",
-            dependencies: [.target(name: "WitnessContext")],
-            path: "Tests"
+            dependencies: [.target(name: "Witness Context")]
         ),
     ],
     swiftLanguageModes: [.v6]
